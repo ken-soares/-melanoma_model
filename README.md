@@ -9,8 +9,21 @@ This CNN model predicts melanoma with 83% accuracy, it is not meant to be an act
 
 ## Build
 
-Extract the archive of the dataset at the root of the project then
-enter these commands in your terminal:
+Extract the archive of the dataset at the root of the project as 
+follows:
+```
+.
+├── archive
+│   └── melanoma_cancer_dataset
+│       ├── test
+│       │   ├── benign
+│       │   └── malignant
+│       └── train
+│           ├── benign
+│           └── malignant
+└── src
+```
+then enter these commands in your terminal:
 ```bash
 python3 -m venv .venv/
 source .venv/bin/activate
